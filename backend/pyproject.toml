@@ -5,7 +5,7 @@ description = "Resilience analysis for a European backbone network"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",
-    "pydantic>=2.9",
+    "pydantic>=2.14.4",
     "uvicorn[standard]>=0.32",
 ]
 
